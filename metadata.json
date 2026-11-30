@@ -1,0 +1,7 @@
+{
+  "name": "Ford Mustang Ultimate Mockup",
+  "description": "Full-fidelity landing page reproduction of the Ford Mustang creative landing page mockup, featuring GSAP, Lenis, and precision Tailwind layout.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
